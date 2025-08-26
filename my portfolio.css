@@ -1,0 +1,126 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+  background-color: #f7f9fc;
+  color: #222;
+}
+
+header{
+  background-color: #111;
+  color: #fff;
+  padding: 15px 30px;
+}
+
+nav{
+  display: flex;
+  align-items: center;
+}
+
+.logo{
+  font-weight: bold;
+  font-size: 24px;
+  color: gold;
+}
+
+.nav-links a{
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+li{
+  display: inline;
+  padding: 16px 20px;
+  
+}
+
+.hero{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  background-color: black;
+  color: white;
+}
+
+.hero-text{
+max-width: 500px;
+}
+
+.hero-text h1{
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.hero-text .highlight{
+  color: #1e90ff;
+}
+
+.hero-text p{
+  margin-bottom: 15px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.social-icons img{
+  width: 30px;
+  margin-right: 10px;
+}
+
+.btn{
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #1e90ff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.hero-image img{
+  width: 200px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+.about, .skills{
+  padding: 30px;
+  text-align: center;
+  background: #fff;
+  margin-top: 10px;
+}
+
+.about h2, .skills h2{
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.highlight{
+  color: #1e90ff;
+}
+
+.tech{
+  background-color: #111;
+  color: white;
+  height: 25vh;
+  align-items: center;
+  align-content: center;
+  text-align: center;
+}
+
+.aaa{
+  background-color: #f7f9fc;
+  color: #111;
+  padding: 10px;
+  border-radius: 0px;
+  text-align: center;
+  justify-content: center;align-content: center;
+  align-items: center;
+width: 60%;
+margin-left: 150px;
+}
